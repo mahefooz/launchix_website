@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://launchix.in/sitemap.xml
